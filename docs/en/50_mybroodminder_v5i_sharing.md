@@ -99,6 +99,8 @@ This option provides a professional educational experience with minimal setup ti
   </a>.
 </p>
 
+!!! Note
+      Educational Dashboards rely on a Premium membership.
 
 ### Custom Dashboard
 

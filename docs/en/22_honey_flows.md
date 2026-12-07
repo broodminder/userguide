@@ -1,314 +1,46 @@
 # Managing Nectar Flows with BroodMinder
 
-Nectar flows are short, dynamic periods during which timing matters.
+!!! note "What you'll learn"
+    How to see a nectar flow coming, understand what your scaled hives tell you about the rest of the apiary, and decide when to add supers or prepare for harvest. At the end of the flow, you’ll record what happened so you can plan better next season.
 
-Knowing that a flow is coming, confirming when it actually starts, understanding how individual colonies are responding, and identifying the right moment to add supers or harvest can have a major impact on the final crop.
+A hive scale is your **rearview mirror**. It shows what the colony has already brought in. Through the **windshield**, you can see what’s ahead: how flowering is progressing and whether the coming weather favors nectar secretion. Look ahead to prepare, then use the scale to check how the bees are responding.
 
-BroodMinder combines hive data, colony information and environmental indicators to help beekeepers manage this entire process — from anticipation to harvest.
+| Step | What to check | What to do |
+| --- | --- | --- |
+| **1. See the flow coming** | Bloom stage, Phenocast and the Nectar Flow Index | Get supers ready and identify which colonies to check first. |
+| **2. Confirm the flow and read it in context** | Daily Productivity and estimated brood levels | Confirm nectar intake and judge what your scaled hives can tell you about the apiary. |
+| **3. Decide when to add supers or harvest** | Recent gains, the Nectar Flow Index forecast and space in the hive | Add room for the coming days or start planning your harvest. |
+| **4. Review the flow for next season** | Bloom dates, first sustained gains and the Nectar Flow Index at the time | Build a local reference for the same bloom next year. |
 
----
+## Step 1. See the flow coming
 
-## The Nectar Flow Management Cycle
+Start with the plants your bees rely on. Are they about to flower, or has the bloom already started? If you’ve recorded bloom dates for that plant at your apiary over past seasons, **Phenocast** can give you an expected flowering date.
 
-**ANTICIPATE → CONFIRM → QUALIFY → FORECAST → ACT → OPTIMIZE**
+Then check the **Nectar Flow Index (NFI)** for the next few days. It shows how favorable the forecast weather is for nectar secretion. When bloom is approaching and the NFI looks favorable, get your supers ready.
 
-Each step answers a different question:
+## Step 2. Confirm the flow and read it in context
 
-- **ANTICIPATE** — When is the next nectar flow likely to begin?
-- **CONFIRM** — Has the flow actually started?
-- **QUALIFY** — Are my colonies responding as expected?
-- **FORECAST** — How is the flow likely to develop?
-- **ACT** — When should I add supers?
-- **OPTIMIZE** — When is the flow ending and when should I harvest?
+On your scaled hives, look for sustained positive **Productivity** and a rising cumulative curve. Productivity filters out weight changes from hive management, such as adding or removing supers. It estimates the colony’s net gain, so you can read the trend without logging each operation to explain those jumps.
 
----
+If you only have scales under a few (or even a single) hives, use **estimated brood levels and recent colony history** to put those gains in context.
 
-## 1. ANTICIPATE
+- **+15 kg on a strong colony with an estimated brood level of 95%** may show what one of your strongest hives can collect during that flow. Use it as an upper-end benchmark for the apiary.
+- **+15 kg on a colony that recently swarmed and went through a brood break** suggests the flow is strong enough for that colony to make substantial gains. Stronger colonies in the same apiary may be bringing in even more. That's how a scale combined with an internal sensor is bringing much more value to your monitoring and decisions.
 
-### Know when the flow is coming
+## Step 3. Decide when to add supers or harvest
 
-A nectar flow begins before significant weight gain appears on the scale.
+Look at recent Productivity alongside the **NFI forecast** and the stage of bloom. Use all three to judge whether the flow is likely to continue, pause or taper off.
 
-The first step is therefore to understand what is happening around the apiary: flowering development, weather conditions and the potential of the available floral resources.
+- **Add supers** if gains are sustained, bloom and the NFI point to more favorable days, and your inspection shows that a colony is running short of usable space.
+- **Get ready for a pause** if the NFI drops but plenty of bloom remains. Check the forecast for a return to favorable conditions.
+- **Plan the harvest** if daily gains are fading, the cumulative curve is flattening and bloom is ending. Check that the honey is ripe before pulling supers for extraction.
 
-BroodMinder's **Nectar Flow Index (NFI)** helps visualize the expected evolution of nectar flow conditions.
+## Step 4. Review the flow for next season
 
-Combined with flowering indicators, it provides an early indication that a potential production period is approaching.
+At the end of the flow, take a few minutes to record what happened:
 
-### What to look for
+- **Record when the flow started.** Look back at the Productivity chart and note the first day of sustained gains.
+- **Save your bloom observations.** Enter the dates for **10% bloom**, **50% bloom** and **end of bloom** for the main forage plant. This will go into an improved Phenocast algorithm re-built for your specific apiary. 
+- **Check the NFI at the start of the flow.** Note the index value when sustained gains began. Over several seasons, this gives you a practical reference for the conditions under which that plant produces a flow at your apiary.
 
-- Increasing Nectar Flow Index
-- Beginning of flowering
-- 10% bloom
-- 50% bloom
-- Favorable weather conditions
-- Expected duration of the flowering period
-
-### Why it matters
-
-Anticipating the flow gives the beekeeper time to prepare colonies and equipment before significant nectar intake begins.
-
-The objective is not to react to weight gain after it happens, but to be ready when the opportunity starts.
-
-> **Anticipate the opportunity before the nectar reaches the hive.**
-
----
-
-## 2. CONFIRM
-
-### See when the flow actually starts
-
-Flowering does not automatically mean nectar production.
-
-Once the expected flowering period begins, hive weight and productivity provide direct evidence of what the colonies are actually collecting.
-
-Before the flow, daily productivity may remain around zero or even be slightly negative as colonies consume their stores.
-
-When nectar intake begins, daily productivity turns positive and cumulative weight starts to rise.
-
-This change provides a clear signal that the nectar flow has started.
-
-### What to look for
-
-- Daily productivity moving from negative to positive
-- Sustained positive weight gain
-- Change in the slope of cumulative production
-- Increased foraging activity
-
-### Key point
-
-The **Nectar Flow Index anticipates** the opportunity.
-
-**Hive productivity confirms it.**
-
-> **The flowers tell you a flow may begin.  
-> The hive tells you when it actually does.**
-
----
-
-## 3. QUALIFY
-
-### Put production into colony context
-
-Not every colony responds to a nectar flow in the same way.
-
-Two hives located next to each other can experience the same weather and floral resources while producing very different results.
-
-This is why productivity should not be interpreted alone.
-
-Combining **productivity data with colony development and brood information** helps explain differences between colonies.
-
-### Example
-
-Consider two colonies in the same apiary:
-
-**Colony A**
-
-- Strong brood development
-- Approximately 95% brood level
-- Strong foraging activity
-- High productivity
-
-**Colony B**
-
-- Declining brood level
-- Reduced colony strength
-- Lower foraging activity
-- Lower productivity
-
-Both colonies experience the same nectar flow.
-
-The difference comes from the colonies themselves.
-
-### Why it matters
-
-Production data tells you **what is happening**.
-
-Colony data helps explain **why it is happening**.
-
-This makes it possible to distinguish between:
-
-- A weak nectar flow
-- A colony-specific problem
-- Insufficient colony strength
-- Abnormal production behavior
-
-> **Measure the flow. Understand the colony.**
-
----
-
-## 4. FORECAST
-
-### Know where production is — and where it is going
-
-Once the nectar flow has started, the next question becomes:
-
-**How long can it continue?**
-
-Current productivity describes what the bees are collecting today.
-
-The Nectar Flow Index provides additional context about the conditions expected over the following days.
-
-Combining the two creates a more complete view:
-
-**MEASURED PRODUCTION → TODAY → EXPECTED CONDITIONS**
-
-### What to look for
-
-- Current daily productivity
-- Cumulative production
-- Nectar Flow Index trend
-- Expected flowering development
-- Weather evolution
-- Differences between measured and expected performance
-
-### Example
-
-A colony may currently be gaining several kilograms per day.
-
-If the Nectar Flow Index remains high or continues increasing, favorable conditions may persist.
-
-If the index begins declining, the beekeeper can anticipate a possible slowdown before it becomes fully visible in hive weight.
-
-### Why it matters
-
-Forecasting helps transform hive monitoring from a retrospective tool into a management tool.
-
-Instead of only knowing what happened yesterday, the beekeeper can begin preparing for what may happen next.
-
-> **Measure today. Prepare for tomorrow.**
-
----
-
-## 5. ACT
-
-### Know when it is time to add supers
-
-During a strong nectar flow, colonies can gain several kilograms per day.
-
-At this stage, available storage space becomes critical.
-
-If additional supers are added too late, lack of space can limit the colony's ability to store incoming nectar.
-
-BroodMinder productivity data makes rapid accumulation visible.
-
-### What to look for
-
-- Strong positive daily productivity
-- Rapid cumulative weight gain
-- Sustained nectar intake over several days
-- Strong colony condition
-
-When these signals align, the beekeeper can make an informed decision to add additional supers.
-
-### From data to action
-
-**Strong colony + sustained productivity + favorable outlook → ADD SUPER**
-
-The objective is simple:
-
-Give the colony enough storage capacity while the opportunity is still developing.
-
-> **Don't wait until the hive is full to react.**
-
----
-
-## 6. OPTIMIZE
-
-### Catch the end of the flow
-
-Knowing when a nectar flow is ending can be just as important as detecting when it starts.
-
-As floral resources decline, daily productivity gradually decreases.
-
-The cumulative production curve begins to flatten.
-
-Eventually, daily gains approach zero or become negative again.
-
-These signals indicate that the production phase is ending.
-
-### What to look for
-
-- Declining daily productivity
-- Several days of decreasing gains
-- Cumulative production reaching a plateau
-- Falling Nectar Flow Index
-- End of flowering
-- Reduced foraging activity
-
-### From data to action
-
-**Declining flow + production plateau → PREPARE TO HARVEST**
-
-Depending on the operation, the same information can also help determine when to:
-
-- Remove supers
-- Harvest honey
-- Move colonies
-- Prepare for the next floral resource
-- Reorganize the apiary
-
-### Why it matters
-
-The goal is not simply to know how much honey was produced.
-
-The goal is to identify the right moment to move from **production management to harvest management**.
-
-> **Catch the end of the flow. Harvest at the right time.**
-
----
-
-## From Anticipation to Harvest
-
-Managing a nectar flow is not based on a single measurement.
-
-It is a sequence of observations and decisions.
-
-| Stage | Question | BroodMinder information | Possible action |
-|---|---|---|---|
-| **ANTICIPATE** | Is a nectar flow approaching? | Nectar Flow Index + flowering | Prepare |
-| **CONFIRM** | Has it actually started? | Daily productivity + weight | Validate the start |
-| **QUALIFY** | Are colonies responding correctly? | Productivity + brood | Identify strong or weak colonies |
-| **FORECAST** | Where is the flow going? | Productivity + Nectar Flow Index | Plan ahead |
-| **ACT** | Do colonies need more space? | Strong cumulative gains | Add supers |
-| **OPTIMIZE** | Is the flow ending? | Falling productivity + plateau | Harvest / move |
-
----
-
-## One Flow. Multiple Data Sources. Better Decisions.
-
-Weather, flowering, hive weight and colony development each provide part of the picture.
-
-Their value increases when they are interpreted together.
-
-BroodMinder brings these signals into a common framework so that the beekeeper can move from simply collecting data to making operational decisions.
-
-### ANTICIPATE
-
-Know when the opportunity is coming.
-
-### CONFIRM
-
-See when production actually begins.
-
-### QUALIFY
-
-Understand why colonies perform differently.
-
-### FORECAST
-
-See where production may be heading.
-
-### ACT
-
-Add capacity when colonies need it.
-
-### OPTIMIZE
-
-Recognize the end of the flow and prepare the harvest.
-
----
-
-## BroodMinder turns hive data into nectar flow decisions
-
-**From anticipation to harvest.**
+Next season, you can compare the new bloom and forecast with what your bees actually collected in previous years.

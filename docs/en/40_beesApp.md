@@ -58,6 +58,11 @@ The Apiaries tab displays information about the selected apiary.
 2. View current weather conditions and forecasts.
 3. Review apiary notes.
 4. View alerts for the selected apiary.
+6. Access plants of your apiary and phenological dates registered over time
+5. Enter new plant phenology observations 
+
+![Apiaries plants](../assets/40_beesApp.assets/Apiary_plants905px.png#mediumImg)
+
 
 
 ## HIVES Tab
