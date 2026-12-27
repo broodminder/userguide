@@ -1,7 +1,49 @@
 
+
+![image](../assets/30_sensors.assets/device_t4.jpg){ style="display: block; margin: 0 auto" }
+
+## BroodMinder T4 (67)
+
+This sensor measures in-hive temperature and will also watch for temperature events such as swarms. Based on that information we will be computing Brood level, hive fitness and a set of specific alerts.
+
+The first BroodMinder-TH was released in 2016. It was model 42 and was evolved into TH2 back in 2019. The SwarmMinder (see below) version TH2SM was introduced in May of 2020 evolving to model 56. In 2023 it was evolved to TH3 and in 2027 to the T4 which is the current version distributed. 
+
+### T4 Features
+
+- 5+ year battery life.
+- Hermetically sealed
+- Improved wireless range
+- Dramatically faster data upload
+
+### Installation
+
+All BroodMinder-T4 device IDs start with 67 so they should be easy to recognize. The normal placement of the sensor is on top of the frame near the middle of the hive box of interest. This position is chosen for several reasons:
+
+- Heat rises, therefore the sensor will feel the heat of the brood below.
+
+- The brood tends towards the middle of the hive and then surrounds the brood with pollen and honey. Placing the temperature sensor here has the best chance of sensing the brood.
+
+- Using this standardized position allows for cross-hive comparisons across the world.
+
+- Use the Bees app to power up the device. Go to the devices tab and then hold your phone near the ID label of the T4. The LED located near the BroodMinder logo should flash to indicate power is on.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![image](../assets/30_sensors.assets/device_th.png){ style="display: block; margin: 0 auto" }
 
-## Broodminder TH (56)
+## BroodMinder TH (56)
 This sensor measures in-hive temperature and humidity and will also watch for temperature events such as swarms. Based on those informations we will be computing Brood level, hive fitness and a set of specific alerts (hotter and colder limits, excessive humidity...).
 
 The first BroodMinder-TH was released in 2016. It was model 42 and was evolved into TH2 back in 2019. The SwarmMinder (see below) version TH2SM was introduced in May of 2020 evolving to model 56. In 2023 it was evolved to TH3 which is the current version distributed. 
@@ -28,7 +70,7 @@ document.getElementById("yt-ZiMcqCIzdvg").addEventListener("click", function() {
 
 ### Installation
 
-All Broodminder-TH device IDs start with 56 so they should be easy to recognize. The normal placement of the sensor is on top of the frame near the middle of the hive box of interest. This position is chosen for several reasons:
+All BroodMinder-TH device IDs start with 56 so they should be easy to recognize. The normal placement of the sensor is on top of the frame near the middle of the hive box of interest. This position is chosen for several reasons:
 
 - Heat rises, therefore the sensor will feel the heat of the brood below.
 
@@ -38,22 +80,22 @@ All Broodminder-TH device IDs start with 56 so they should be easy to recognize.
 
 If you are in a cold climate and you overwinter in more than two boxes, then you may want to move the sensors up to under the inner cover. This is because as the cluster moves above a sensor, that sensor tends to sense the outside temperature (since heat rises).
 
-By placing the Broodminder-TH sensor right below the inner cover, you will sense the heat of the entire hive.  Condensation is very likely when it reaches 100% and you may want to inspect the hive and take appropriate action if necessary.
+By placing the BroodMinder-TH sensor right below the inner cover, you will sense the heat of the entire hive.  Condensation is very likely when it reaches 100% and you may want to inspect the hive and take appropriate action if necessary.
 
 Note: Relative humidity (RH) depends both on moisture in the air and temperature. As temperature goes down, RH goes up. A good example is when RH = 100% outside dew forms. The same thing will happen in your hive.
 
-If you move the Broodminder-TH to the top, then you may want to move the other Broodminder-TH to right below the top box. That way you will see as the cluster moves up past this box.
+If you move the BroodMinder-TH to the top, then you may want to move the other BroodMinder-TH to right below the top box. That way you will see as the cluster moves up past this box.
 
-As a final note, the Broodminder-TH is thin enough that if you want to experiment with different positions such as between the frames you can. We would love to know how this works for you and what you learn.
+As a final note, the BroodMinder-TH is thin enough that if you want to experiment with different positions such as between the frames you can. We would love to know how this works for you and what you learn.
 
-Whatever position you choose, you can add a tag to the data using the Broodminder app. We'll talk about doing that in a later chapter.
+Whatever position you choose, you can add a tag to the data using the BroodMinder app. We'll talk about doing that in a later chapter.
 
 
 !!! Note
     Do not forget to adjust the actual date/time you installed the device in hive. It is necessary to start with clean data from the onset, otherwise (if you powered on a few days before) the brood estimation will start with the data from your livingroom!
 
 ### SwarmMinder
-SwarmMinder is a special feature of BroodMinder TH and T. The device is scaning for sudden thermal variations. It enters a decision loop that depending on how in-hive conditions evolve, might end-up trigering a *Themperature Event*. 
+SwarmMinder is a special feature of BroodMinder TH and T. The device is scaning for sudden thermal variations. It enters a decision loop that depending on how in-hive conditions evolve, might end-up trigering a *Temperature Event*. 
 
 See below the details of this feature.
 
@@ -65,7 +107,7 @@ If your plastic wrapper gets used by time, you can order new ones and replace th
 
 <hr>
 
-## Broodminder-T (47)
+## BroodMinder T (47)
 
 The BroodMinder-T (**Temperature**) is a cost reduced version of the BroodMinder-TH. It will sense the hive temperature which will indicate brood rearing during the season and winter survival during the winter. We will be computing Brood level, hive fitness and a set of specific alerts (hotter and colder limits..) 
 
@@ -77,8 +119,8 @@ BroodMinder-T was introduced in 2019 as model 41 and evolved to the SwarmMinder 
 All BroodMinder-T device IDs start with 47 so they should be easy to recognize.
 However, they exist in 2 versions :
 
-- Broodminder-T2 with a button (until febr. 2023), 
-- Broodminder-T3 without button (from febr. 2023 ahead ).
+- BroodMinder-T2 with a button (until febr. 2023), 
+- BroodMinder-T3 without button (from febr. 2023 ahead ).
 
 For the version with no button, just remove the "remove before use" tag and it will run automatically.
 
@@ -100,7 +142,7 @@ The normal placement of the sensor is on top of the frame near the middle of the
 
 ### SwarmMinder
 
-Broodminder-T model 47 also operates with SwarmMinder. Find all the details in the paragraph below.
+BroodMinder-T model 47 also operates with SwarmMinder. Find all the details in the paragraph below.
 
 
 ### Maintenance
